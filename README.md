@@ -6,7 +6,7 @@
 College students often run out of time for assignments, revision and sleep.
 
 ## Solution
-A watch that pauses time for everyone except the wearer, giving extra time when it's needed.
+GIAN IS THE BEST
 
 ## Key features
 - One button to pause and resume time
