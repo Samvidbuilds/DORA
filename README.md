@@ -11,7 +11,7 @@ A watch that pauses time for everyone except the wearer, giving extra time when 
 ## Key features
 - One button to pause and resume time
 - One-hour limit per day to prevent overuse
-- Alarm before time restarts
+- Alarm before time restarts.
 
 ## Inventor
 Samvid Dinesh Nayak
